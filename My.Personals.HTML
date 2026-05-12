@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Midweek Culture Night</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f1eb;
+      color: #1f1f1f;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+      url('https://images.unsplash.com/photo-1526243741027-444d633d7365?q=80&w=1600&auto=format&fit=crop') center/cover;
+      color: white;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .hero {
+      max-width: 900px;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      margin-bottom: 20px;
+      letter-spacing: -2px;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 700px;
+      margin: 0 auto 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #b68d40;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #8f6f31;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #2e2a26;
+    }
+
+    .section-subtitle {
+      max-width: 850px;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #222;
+      font-size: 1.5rem;
+    }
+
+    .highlight {
+      background: #1f1f1f;
+      color: white;
+      text-align: center;
+      padding: 100px 10%;
+    }
+
+    .highlight h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .quote {
+      font-size: 1.4rem;
+      font-style: italic;
+      max-width: 850px;
+      margin: 20px auto;
+      color: #ddd;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .team-member {
+      background: white;
+      border-radius: 18px;
+      overflow: hidden;
+      padding: 0 0 25px 0;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+    }
+
+    .team-member img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .team-content {
+      padding: 25px;
+    }
+
+    .team-member h3 {
+      margin-bottom: 8px;
+      font-size: 1.4rem;
+    }
+
+    .role {
+      color: #b68d40;
+      font-weight: bold;
+      margin-bottom: 14px;
+    }
+
+    .streams {
+      background: #fff;
+    }
+
+    .stream-box {
+      background: #faf7f2;
+      padding: 30px;
+      border-left: 5px solid #b68d40;
+      border-radius: 12px;
+      margin-bottom: 25px;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    footer h2 {
+      margin-bottom: 15px;
+      font-size: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.8rem;
+      }
+
+      .highlight h2 {
+        font-size: 2rem;
+      }
+
+      section {
+        padding: 60px 7%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="hero">
+    <h1>Midweek Culture Night</h1>
+    <p>
+      A library book club reimagined. Conversation, atmosphere, books, drinks,
+      and community. Designed for modern readers who want more than just another reading list.
+    </p>
+    <a href="#concept" class="btn">Explore the Concept</a>
+  </div>
+</header>
+
+<section id="concept">
+  <h2 class="section-title">The Opportunity</h2>
+  <p class="section-subtitle">
+    Midweek Culture Night transforms the library into a modern cultural destination.
+    The programme is designed around social connection, literary discovery, and curated experiences.
+    It responds directly to changing reader behaviour, BookTok culture, and the growing demand for low-pressure community experiences.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>6-Week Cohorts</h3>
+      <p>Structured weekly gatherings designed around curated themes, modern titles, and meaningful discussion.</p>
+    </div>
+
+    <div class="card">
+      <h3>Culture First</h3>
+      <p>Less homework, more atmosphere. Think wine, conversation, lighting, music, and discovery.</p>
+    </div>
+
+    <div class="card">
+      <h3>Built for Modern Readers</h3>
+      <p>Created for adults who want connection and culture without intimidating literary spaces.</p>
+    </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="highlight">
+  <h2>Reading as Midweek Culture Night</h2>
+  <p class="quote">
+    “People are not buying a reading list. They are buying connection.”
+  </p>
+</section>
+
+<section>
+  <h2 class="section-title">Meet the Strategic Team</h2>
+  <p class="section-subtitle">
+    The project was shaped through five specialist AI personas, each responsible for a critical part of the programme.
+  </p>
+
+  <div class="team-grid">
+
+    <div class="team-member">
+      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=600&auto=format&fit=crop" alt="Dr. Simon Vale">
+      <div class="team-content">
+      <h3>🔬 Dr. Simon Vale</h3>
+      <div class="role">The Scientist</div>
+      <p>
+        Market intelligence and audience validation lead. Simon focuses on reader behaviour,
+        pricing models, commercial sustainability, and identifying underserved audiences.
+      </p>
+    </div>
+    </div>
+
+    <div class="team-member">
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=600&auto=format&fit=crop" alt="Elena Mercer">
+      <div class="team-content">
+      <h3>🎨 Elena Mercer</h3>
+      <div class="role">The Designer</div>
+      <p>
+        Experience and positioning strategist. Elena transformed the idea from a traditional book club
+        into a premium cultural experience.
+      </p>
+    </div>
+    </div>
+
+    <div class="team-member">
+      <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=600&auto=format&fit=crop" alt="Marcus Reed">
+      <div class="team-content">
+      <h3>🛠 Marcus Reed</h3>
+      <div class="role">The Maker</div>
+      <p>
+        Execution and rollout lead. Marcus focuses on pilot delivery, operational flow,
+        and launching quickly without unnecessary complexity.
+      </p>
+    </div>
+    </div>
+
+    <div class="team-member">
+      <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=600&auto=format&fit=crop" alt="Claire Donovan">
+      <div class="team-content">
+      <h3>📢 Claire Donovan</h3>
+      <div class="role">The Communicator</div>
+      <p>
+        Messaging and audience engagement lead. Claire shaped the programme voice,
+        positioning, and community-building strategy.
+      </p>
+    </div>
+    </div>
+
+    <div class="team-member">
+      <img src="https://images.unsplash.com/photo-1504257432389-52343af06ae3?q=80&w=600&auto=format&fit=crop" alt="Patrick Sloan">
+      <div class="team-content">
+      <h3>🗂 Patrick Sloan</h3>
+      <div class="role">The Manager</div>
+      <p>
+        Sustainability and operations lead. Patrick ensures the programme remains scalable,
+        organised, and commercially sustainable long term.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="streams">
+  <h2 class="section-title">Programme Streams</h2>
+  <p class="section-subtitle">
+    Three carefully designed cohort experiences, each built around different reader motivations.
+  </p>
+
+  <div class="stream-box">
+    <h3>Contemporary Fiction Cohort</h3>
+    <p>
+      Literary fiction, modern classics, and thoughtful discussion for readers seeking depth,
+      culture, and conversation.
+    </p>
+  </div>
+
+  <div class="stream-box">
+    <h3>Big Ideas Nonfiction Cohort</h3>
+    <p>
+      Psychology, business, science, politics, and memoirs for curious professionals and lifelong learners.
+    </p>
+  </div>
+
+  <div class="stream-box">
+    <h3>Discovery & Pop Culture Cohort</h3>
+    <p>
+      BookTok favourites, romance, thrillers, debut fiction, and social reading experiences designed for energy and accessibility.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Why This Works</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Community</h3>
+      <p>
+        Readers increasingly want real-world connection after years of isolated digital experiences.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Discovery</h3>
+      <p>
+        Modern readers crave curated recommendations that feel personal and culturally relevant.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Experience</h3>
+      <p>
+        The library becomes a destination, not simply a service.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h2>Midweek Culture Night</h2>
+  <p>
+    Reading. Conversation. Atmosphere. Community.
+  </p>
+  <br>
+  <p>
+    Developed by Heather O'Malley and Team.
+  </p>
+</footer>
+
+</body>
+</html>
